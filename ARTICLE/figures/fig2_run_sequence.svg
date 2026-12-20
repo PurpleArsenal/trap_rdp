@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2786" viewBox="0 0 1600 2786">
+<title>One run of trap_rdp</title>
+<rect x="0" y="0" width="1600" height="2786" fill="#fafafa"/>
+<text x="14" y="62" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="40" font-weight="bold" fill="#1a1a1a">One run of</text>
+<text x="266.98" y="62" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="36" font-weight="bold" fill="#1a1a1a">trap_rdp</text>
+<text x="14" y="93" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">time runs down the page</text>
+<rect x="1454.68" y="26" width="26" height="26" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="5"/>
+<text x="1493.68" y="44" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#0b57d0">operator</text>
+<rect x="1258.88" y="26" width="26" height="26" fill="#fdecec" stroke="#c5221f" stroke-width="2" rx="5"/>
+<text x="1297.88" y="44" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#c5221f">hijack point</text>
+<rect x="846.85" y="26" width="26" height="26" fill="#eceef0" stroke="#80868b" stroke-width="2" rx="5"/>
+<text x="885.85" y="44" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#1a1a1a">untouched Windows component</text>
+<polyline points="1167.96,75 1205.12,75" fill="none" stroke="#c5221f" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1214.96,75 1202.96,81.5 1202.96,68.5" fill="#c5221f"/>
+<text x="1231.96" y="82" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#c5221f">SetStringValue</text>
+<text x="1422.27" y="82" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#c5221f">writes to cp.log</text>
+<polyline points="876.52,75 910.52,75" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<polyline points="910.52,82 923.52,75 910.52,68" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="940.52" y="82" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#1a1a1a">result back on Kali</text>
+<polyline points="673.7,75 710.86,75" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="720.7,75 708.7,81.5 708.7,68.5" fill="#0b57d0"/>
+<text x="737.7" y="82" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#1a1a1a">command</text>
+<rect x="14" y="112" width="278" height="2574" fill="#f0f1f3" stroke="none"/>
+<rect x="296" y="112" width="226" height="2574" fill="#f0f1f3" stroke="none"/>
+<rect x="526" y="112" width="302" height="2574" fill="#f0f1f3" stroke="none"/>
+<rect x="832" y="112" width="468" height="2574" fill="#f0f1f3" stroke="none"/>
+<rect x="1304" y="112" width="282" height="2574" fill="#f0f1f3" stroke="none"/>
+<rect x="15" y="113" width="276" height="90" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="61.65" y="166" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">Kali (operator)</text>
+<rect x="297" y="113" width="224" height="90" fill="#e2e4e7" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="331.41" y="166" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">WinRM 5985</text>
+<rect x="527" y="113" width="300" height="90" fill="#e2e4e7" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="583.7" y="151.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">Task Scheduler</text>
+<text x="617.17" y="180.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">(SYSTEM)</text>
+<rect x="833" y="113" width="466" height="90" fill="#e2e4e7" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="960.35" y="151.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">registry and files</text>
+<text x="1007.6" y="180.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">on host-a</text>
+<rect x="1305" y="113" width="280" height="90" fill="#e2e4e7" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="1313.16" y="166" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">RDP client + LogonUI</text>
+<rect x="31.25" y="297.75" width="243.5" height="67.5" fill="#ffffff" stroke="#0b57d0" stroke-width="2.5" rx="10"/>
+<text x="102.41" y="336.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#0b57d0">cp-trap</text>
+<circle cx="30" cy="296.5" r="17" fill="#fafafa"/>
+<circle cx="30" cy="296.5" r="13" fill="#0b57d0"/>
+<text x="24.09" y="302.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">1</text>
+<rect x="313" y="266" width="192" height="131" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="326" y="302" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">two files</text>
+<text x="326" y="337" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">uploaded,</text>
+<text x="326" y="372" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">size checked</text>
+<rect x="849" y="263" width="434" height="137" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="862" y="299" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#1a1a1a">C:\Windows\Temp</text>
+<text x="862" y="340" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cplog2_signed.dll</text>
+<text x="1096.91" y="340" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">the shim</text>
+<text x="862" y="375" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_mode3c.ps1</text>
+<text x="1046.34" y="375" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">the installer</text>
+<polyline points="276,331.5 302.16,331.5" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="312,331.5 300,338 300,325" fill="#0b57d0"/>
+<polyline points="506,331.5 838.16,331.5" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="848,331.5 836,338 836,325" fill="#0b57d0"/>
+<rect x="313" y="593.5" width="192" height="131" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="326" y="629.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">schtasks:</text>
+<text x="326" y="664.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">create, run</text>
+<text x="326" y="699.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">HealthChk</text>
+<rect x="543" y="555.5" width="268" height="207" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="556" y="591.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">task HealthChk</text>
+<text x="556" y="632.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">runs as SYSTEM:</text>
+<text x="556" y="667.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">C:\Windows\Temp\</text>
+<text x="556" y="702.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_mode3c.ps1</text>
+<text x="556" y="737.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">-Mode Install</text>
+<circle cx="542" cy="554.5" r="17" fill="#fafafa"/>
+<circle cx="542" cy="554.5" r="13" fill="#0b57d0"/>
+<text x="536.09" y="560.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">2</text>
+<rect x="849" y="428" width="434" height="462" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<rect x="852.75" y="698.75" width="426.5" height="183.5" fill="#fdecec" stroke="#c5221f" stroke-width="1.5" rx="8"/>
+<text x="862" y="464" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">what Install changes</text>
+<text x="862" y="505" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">backups in</text>
+<text x="987.02" y="505" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">C:\Windows\Temp</text>
+<text x="1176.63" y="505" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">:</text>
+<text x="874.64" y="540" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_owner_backup.txt</text>
+<text x="874.64" y="575" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_acl_backup.txt</text>
+<text x="874.64" y="610" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_real.txt</text>
+<text x="862" y="645" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">key owner → SYSTEM</text>
+<text x="862" y="680" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">an ACE for SYSTEM (FullControl)</text>
+<text x="862" y="725" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the DLL copied:</text>
+<text x="874.64" y="760" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#c5221f">C:\Windows\System32\cplog2.dll</text>
+<text x="862" y="795" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#c5221f">the value written:</text>
+<text x="874.64" y="830" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#c5221f">{60b78e88-...}\InprocServer32</text>
+<text x="874.64" y="865" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#c5221f">C:\Windows\System32\cplog2.dll</text>
+<circle cx="848" cy="427" r="17" fill="#fafafa"/>
+<circle cx="848" cy="427" r="13" fill="#0b57d0"/>
+<text x="842.09" y="433" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">3</text>
+<polyline points="506,659 532.16,659" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="542,659 530,665.5 530,652.5" fill="#0b57d0"/>
+<polyline points="812,659 838.16,659" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="848,659 836,665.5 836,652.5" fill="#0b57d0"/>
+<polyline points="409,398 409,584.12" fill="none" stroke="#0b57d0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="409,591.5 403.5,582.5 414.5,582.5" fill="#0b57d0"/>
+<rect x="31" y="918" width="244" height="166" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="44" y="954" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">TRAP INSTALLED</text>
+<text x="44" y="989" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">(rc=0)</text>
+<text x="44" y="1024" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">task, report and</text>
+<text x="44" y="1059" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">uploads removed</text>
+<polyline points="677,763.5 677,1001 289,1001" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<polyline points="289,994 276,1001 289,1008" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="321.7" y="989" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">report</text>
+<text x="395.89" y="989" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp3c_out.txt</text>
+<text x="547.58" y="989" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">: exit: 0</text>
+<polyline points="153,366.5 153,908.62" fill="none" stroke="#0b57d0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="153,916 147.5,907 158.5,907" fill="#0b57d0"/>
+<text x="1120.52" y="1137" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#c5221f">SetStringValue</text>
+<rect x="1321" y="1162" width="248" height="172" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="1334" y="1198" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">RDP without NLA:</text>
+<text x="1334" y="1239" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the logon screen</text>
+<text x="1334" y="1274" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the user types</text>
+<text x="1334" y="1309" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the password</text>
+<circle cx="1320" cy="1161" r="17" fill="#fafafa"/>
+<circle cx="1320" cy="1161" r="13" fill="#0b57d0"/>
+<text x="1314.09" y="1167" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">4</text>
+<rect x="849" y="1179.5" width="434" height="137" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="862" y="1215.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#1a1a1a">C:\Windows\Temp\cp.log</text>
+<text x="862" y="1256.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">CAP|typed|&lt;value&gt;</text>
+<text x="862" y="1291.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">one line per change of the field</text>
+<polyline points="1320,1248 1293.84,1248" fill="none" stroke="#c5221f" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1284,1248 1296,1241.5 1296,1254.5" fill="#c5221f"/>
+<rect x="31.25" y="1383.25" width="243.5" height="67.5" fill="#ffffff" stroke="#0b57d0" stroke-width="2.5" rx="10"/>
+<text x="109.64" y="1422" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#0b57d0">cp-log</text>
+<circle cx="30" cy="1382" r="17" fill="#fafafa"/>
+<circle cx="30" cy="1382" r="13" fill="#0b57d0"/>
+<text x="24.09" y="1388" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">5</text>
+<rect x="313" y="1386.5" width="192" height="61" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="326" y="1422.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">reads</text>
+<text x="394.01" y="1422.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp.log</text>
+<rect x="849" y="1366" width="434" height="102" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="862" y="1402" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#1a1a1a">C:\Windows\Temp\cp.log</text>
+<text x="862" y="1443" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">read over WinRM</text>
+<polyline points="276,1417 302.16,1417" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="312,1417 300,1423.5 300,1410.5" fill="#0b57d0"/>
+<polyline points="506,1417 838.16,1417" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="848,1417 836,1423.5 836,1410.5" fill="#0b57d0"/>
+<rect x="31" y="1496" width="244" height="131" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="44" y="1532" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#1a1a1a">LAB\user</text>
+<text x="44" y="1567" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the password</text>
+<text x="44" y="1602" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">typed at the screen</text>
+<polyline points="1066,1469 1066,1561.5 289,1561.5" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<polyline points="289,1554.5 276,1561.5 289,1568.5" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round"/>
+<polyline points="153,1452 153,1486.62" fill="none" stroke="#0b57d0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="153,1494 147.5,1485 158.5,1485" fill="#0b57d0"/>
+<rect x="31.25" y="1722.25" width="243.5" height="115.5" fill="#ffffff" stroke="#0b57d0" stroke-width="2.5" rx="10"/>
+<text x="95.19" y="1761" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#0b57d0">cp-force</text>
+<text x="95.19" y="1809" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#0b57d0">LAB\user</text>
+<circle cx="30" cy="1721" r="17" fill="#fafafa"/>
+<circle cx="30" cy="1721" r="13" fill="#0b57d0"/>
+<text x="24.09" y="1727" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">6</text>
+<rect x="313" y="1714.5" width="192" height="131" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="326" y="1750.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">schtasks:</text>
+<text x="326" y="1785.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">create, run,</text>
+<text x="326" y="1820.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">delete SysLock</text>
+<rect x="543" y="1659" width="268" height="242" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="556" y="1695" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">task SysLock</text>
+<text x="556" y="1736" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">runs as the user,</text>
+<text x="556" y="1771" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">interactive:</text>
+<text x="556" y="1806" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">rundll32.exe</text>
+<text x="556" y="1841" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">user32.dll,</text>
+<text x="556" y="1876" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">LockWorkStation</text>
+<rect x="1321" y="1714.5" width="248" height="131" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="1334" y="1750.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the session is</text>
+<text x="1334" y="1785.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">locked:</text>
+<text x="1334" y="1820.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">lock screen</text>
+<polyline points="276,1780 302.16,1780" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="312,1780 300,1786.5 300,1773.5" fill="#0b57d0"/>
+<polyline points="506,1780 532.16,1780" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="542,1780 530,1786.5 530,1773.5" fill="#0b57d0"/>
+<polyline points="812,1780 1310.16,1780" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1320,1780 1308,1786.5 1308,1773.5" fill="#0b57d0"/>
+<text x="1120.52" y="1948" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#c5221f">SetStringValue</text>
+<rect x="1321" y="1973" width="248" height="131" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="1334" y="2009" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the user types</text>
+<text x="1334" y="2044" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the password</text>
+<text x="1334" y="2079" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">again</text>
+<rect x="849" y="1987.5" width="434" height="102" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="862" y="2023.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="bold" fill="#1a1a1a">C:\Windows\Temp\cp.log</text>
+<text x="862" y="2064.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">one more line</text>
+<polyline points="1320,2038.5 1293.84,2038.5" fill="none" stroke="#c5221f" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="1284,2038.5 1296,2032 1296,2045" fill="#c5221f"/>
+<polyline points="1445,1846.5 1445,1963.62" fill="none" stroke="#80868b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1445,1971 1439.5,1962 1450.5,1962" fill="#80868b"/>
+<rect x="31.25" y="2275.75" width="243.5" height="67.5" fill="#ffffff" stroke="#0b57d0" stroke-width="2.5" rx="10"/>
+<text x="73.51" y="2314.5" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="24" font-weight="bold" fill="#0b57d0">cp-rollback</text>
+<circle cx="30" cy="2274.5" r="17" fill="#fafafa"/>
+<circle cx="30" cy="2274.5" r="13" fill="#0b57d0"/>
+<text x="24.09" y="2280.5" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="17" font-weight="bold" fill="#ffffff">7</text>
+<rect x="313" y="2209" width="192" height="201" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="326" y="2245" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">uploads the</text>
+<text x="326" y="2280" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">rollback script</text>
+<text x="326" y="2315" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">schtasks:</text>
+<text x="326" y="2350" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">create, run</text>
+<text x="326" y="2385" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">HealthChk</text>
+<rect x="543" y="2206" width="268" height="207" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="556" y="2242" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">task HealthChk</text>
+<text x="556" y="2283" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">runs as SYSTEM:</text>
+<text x="556" y="2318" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">C:\Windows\Temp\</text>
+<text x="556" y="2353" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_rollback_all.ps1</text>
+<text x="556" y="2388" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">-Mode Rollback</text>
+<rect x="849" y="2136" width="434" height="347" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<text x="862" y="2172" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">what Rollback does</text>
+<text x="862" y="2213" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">restored from the backups:</text>
+<text x="874.64" y="2248" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the value, the type</text>
+<text x="874.64" y="2283" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the owner, the DACL</text>
+<text x="862" y="2318" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">removed:</text>
+<text x="874.64" y="2353" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the shim from System32</text>
+<text x="874.64" y="2388" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the 3 backups, cp.log,</text>
+<text x="874.64" y="2423" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">the scripts and reports</text>
+<text x="874.64" y="2458" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">task HealthChk</text>
+<polyline points="276,2309.5 302.16,2309.5" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="312,2309.5 300,2316 300,2303" fill="#0b57d0"/>
+<polyline points="506,2309.5 532.16,2309.5" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="542,2309.5 530,2316 530,2303" fill="#0b57d0"/>
+<polyline points="812,2309.5 838.16,2309.5" fill="none" stroke="#0b57d0" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="848,2309.5 836,2316 836,2303" fill="#0b57d0"/>
+<rect x="31" y="2511" width="244" height="166" fill="#e8f0fe" stroke="#0b57d0" stroke-width="2" rx="10"/>
+<text x="44" y="2547" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="bold" fill="#1a1a1a">ROLLBACK</text>
+<text x="44" y="2582" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="bold" fill="#1a1a1a">COMPLETE -</text>
+<text x="44" y="2617" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="bold" fill="#1a1a1a">NO TRACES LEFT</text>
+<text x="44" y="2652" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="bold" fill="#1a1a1a">(rc=0)</text>
+<polyline points="677,2414 677,2594 289,2594" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<polyline points="289,2587 276,2594 289,2601" fill="none" stroke="#0b57d0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="315.38" y="2582" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">report</text>
+<text x="389.57" y="2582" font-family="'DejaVu Sans Mono', Consolas, Menlo, monospace" font-size="21" font-weight="normal" fill="#1a1a1a">cp_rb_out.txt</text>
+<text x="553.9" y="2582" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="normal" fill="#1a1a1a">: exit: 0</text>
+<polyline points="153,2344.5 153,2501.62" fill="none" stroke="#0b57d0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="153,2509 147.5,2500 158.5,2500" fill="#0b57d0"/>
+<rect x="15" y="2687" width="1568" height="84" fill="#ffffff" stroke="#80868b" stroke-width="2" rx="10"/>
+<rect x="14" y="2694" width="10" height="70" fill="#1a1a1a" stroke="none" rx="4"/>
+<text x="50" y="2718" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1a1a1a">Event logs are not removed.</text>
+<text x="50" y="2749" font-family="'DejaVu Sans', Verdana, Geneva, sans-serif" font-size="21" font-weight="normal" fill="#5f6368">TaskScheduler/Operational, Windows PowerShell (4104 holds the full text of both scripts) and WinRM keep this run.</text>
+</svg>
